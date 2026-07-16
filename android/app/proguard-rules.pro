@@ -1,0 +1,7 @@
+-keep class com.dexterous.** { *; }
+-keepattributes Signature,InnerClasses,EnclosingMethod
+-keepattributes *Annotation*
+-keep class com.google.gson.** { *; }
+-keep class * extends com.google.gson.reflect.TypeToken
+-keep class * extends java.util.ArrayList
+-dontwarn com.dexterous.**

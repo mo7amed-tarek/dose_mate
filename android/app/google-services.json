@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "1011958430237",
+    "project_id": "dose-mate-54e7d",
+    "storage_bucket": "dose-mate-54e7d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011958430237:android:b4b282b6bdaabd586264f4",
+        "android_client_info": {
+          "package_name": "com.example.dose_mate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011958430237-kd0rr200norik6c7f8jjib7il06iluj8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClD5ihpvWf3U-e8O9JfXFNCSyEwkSbWLA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011958430237-kd0rr200norik6c7f8jjib7il06iluj8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1011958430237-5q9r3s8pfjqpeqtgbq2o99r1cl1golki.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mohamedtarek.dosemate"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011958430237:android:2ac6eb5c123a972f6264f4",
+        "android_client_info": {
+          "package_name": "com.mohamedtarek.dosemate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011958430237-04sedkdeie9901nt348r42fdsvma71b9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mohamedtarek.dosemate",
+            "certificate_hash": "8c6579881e6c6ea404eefec6c5a44db5d01b0bd0"
+          }
+        },
+        {
+          "client_id": "1011958430237-92v2hp63s2upgpmfuajjuibe4jogobqs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mohamedtarek.dosemate",
+            "certificate_hash": "62550bfc96a35f158f21e745194aa65b259ea32c"
+          }
+        },
+        {
+          "client_id": "1011958430237-dgu126v4j6p5rfn1tpjk105nhj70e8nc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mohamedtarek.dosemate",
+            "certificate_hash": "a8e3844ba421535874725b0214ea92bcfe29a37f"
+          }
+        },
+        {
+          "client_id": "1011958430237-kd0rr200norik6c7f8jjib7il06iluj8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClD5ihpvWf3U-e8O9JfXFNCSyEwkSbWLA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011958430237-kd0rr200norik6c7f8jjib7il06iluj8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1011958430237-5q9r3s8pfjqpeqtgbq2o99r1cl1golki.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mohamedtarek.dosemate"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

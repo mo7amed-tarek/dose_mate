@@ -1,0 +1,29 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "dose-mate-54e7d",
+          "appId": "1:1011958430237:android:b4b282b6bdaabd586264f4",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "dose-mate-54e7d",
+          "configurations": {
+            "android": "1:1011958430237:android:b4b282b6bdaabd586264f4",
+            "ios": "1:1011958430237:ios:f828fba511e014346264f4",
+            "macos": "1:1011958430237:ios:f828fba511e014346264f4",
+            "web": "1:1011958430237:web:6170183d9c8ee4d26264f4",
+            "windows": "1:1011958430237:web:a7c08882f3871cd16264f4"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#1A1A2E"
+    android:padding="32dp">
+
+    <!-- أيقونة المنبه -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="💊"
+        android:textSize="80sp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- عنوان المنبه -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DoseMate"
+        android:textColor="#A78BFA"
+        android:textSize="18sp"
+        android:letterSpacing="0.2"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- الرسالة الرئيسية -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="حان موعد جرعتك!"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- الوقت الحالي -->
+    <TextView
+        android:id="@+id/tvTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="الآن"
+        android:textColor="#C4B5FD"
+        android:textSize="16sp"
+        android:layout_marginBottom="48dp"/>
+
+    <!-- مساحة فارغة -->
+    <View
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- زر إيقاف المنبه -->
+    <Button
+        android:layout_width="280dp"
+        android:layout_height="64dp"
+        android:text="✅  إيقاف المنبه وفتح التطبيق"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#7C3AED"
+        android:onClick="onDismissAlarm"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"/>
+
+    <!-- زر التأجيل -->
+    <Button
+        android:layout_width="280dp"
+        android:layout_height="56dp"
+        android:text="⏰  تأجيل 5 دقائق"
+        android:textSize="14sp"
+        android:textColor="#C4B5FD"
+        android:backgroundTint="#2D2D4E"
+        android:onClick="onSnoozeAlarm"
+        android:layout_marginBottom="32dp"/>
+
+</LinearLayout>
